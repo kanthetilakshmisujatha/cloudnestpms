@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+
+.force-white-text {
+  color: #ffffff !important;
+}
+
+.text-border {
+  -webkit-text-stroke: 1px #000000; /* Black border for contrast */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Optional shadow for depth */
+}
+
+.hover-effect {
+  transition: transform 0.3s ease, text-opacity 0.3s ease;
+}
+
+.hover-effect:hover {
+  transform: scale(1.05);
+  text-opacity: 0.8;
+}
+
+.shadow-with-opacity {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5); /* Black shadow with 50% opacity, adjustable */
+}
